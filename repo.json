@@ -1,0 +1,6 @@
+{
+  "name": "nse-corporate-announcements-api",
+  "description": "NSE India corporate announcements, corporate actions, board meetings and bulk deals as JSON or CSV in Python: the endpoints, their silent limits, a parser for dividends, bonus and splits",
+  "homepage": "https://apify.com/data_daemon/nse-corporate-announcements",
+  "topics": ["nse", "nse-india", "corporate-announcements", "corporate-actions", "bulk-deals", "dividends", "indian-stock-market", "python", "stock-market-data"]
+}

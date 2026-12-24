@@ -1,0 +1,46 @@
+exDate,recordDate,symbol,company,isin,series,purpose,actionType,amountPerShare,ratio,faceValueFrom,faceValueTo,faceValue
+2026-11-20,2026-11-20,ALUFLUOR,Alufluoride Limited,INE058F01019,EQ,Interim Dividend - Rs 2.50 Per Share,dividend,2.5,,,,10.0
+2026-11-20,2026-11-20,ASHOKLEY,Ashok Leyland Limited,INE208A01029,EQ,Interim Dividend - Re 1 Per Share,dividend,1.0,,,,1.0
+2026-11-20,2026-11-20,BFINVEST,BF Investment Limited,INE878K01010,EQ,Interim Dividend - Rs 20 Per Share,dividend,20.0,,,,5.0
+2026-11-20,2026-11-20,JAMNAAUTO,Jamna Auto Industries Limited,INE039C01016,EQ,Interim Dividend - Re 1 Per Share,dividend,1.0,,,,1.0
+2026-11-20,2026-11-20,MARSONS,Marsons Limited,INE415B01044,EQ,Interim Dividend - Re 0.05 Per Share,dividend,0.05,,,,1.0
+2026-11-20,2026-11-20,MEDIASSIST,Medi Assist Healthcare Services Limited,INE456Z01021,EQ,Buy Back,buyback,,,,,5.0
+2026-11-20,2026-11-20,OIL,Oil India Limited,INE274J01014,EQ,Interim Dividend - Rs 7 Per Share,dividend,7.0,,,,10.0
+2026-11-20,2026-11-20,POLYPLEX,Polyplex Corporation Limited,INE633B01018,EQ,Interim Dividend - Rs 12 Per Share,dividend,12.0,,,,10.0
+2026-11-20,2026-11-20,RAMAPHO,Rama Phosphates Limited,INE809A01024,EQ,Interim Dividend - Re 0.50 Per Share,dividend,0.5,,,,5.0
+2026-11-20,2026-11-20,SKYWAYS,Skyways Air Services Limited,INE0PX301025,EQ,Interim Dividend - Re 0.40 Per Share,dividend,0.4,,,,10.0
+2026-11-20,2026-11-20,SMLMAH,SML Mahindra Limited,INE294B01019,EQ,Rights 2:7 @ Premium Rs 3496/-,rights,,2:7,,,10.0
+2026-11-20,2026-11-20,STEELCAS,Steelcast Limited,INE124E01020,EQ,Interim Dividend - Re 0.45 Per Share,dividend,0.45,,,,1.0
+2026-11-20,2026-11-20,TALBROAUTO,Talbros Automotive Components Limited,INE187D01011,EQ,Interim Dividend - Re 0.30 Per Share,dividend,0.3,,,,2.0
+2026-11-20,2026-11-20,VENUSPIPES,Venus Pipes & Tubes Limited,INE0JA001018,EQ,Interim Dividend - Re 0.50 Per Share,dividend,0.5,,,,10.0
+2026-11-23,2026-11-23,815GS2026,GOVERNMENT OF INDIA,IN0020140060,GS,Interest Payment,interestPayment,,,,,100.0
+2026-11-23,2026-11-23,PASHUPATI,Pashupati Cotspin Limited,INE124Y01010,EQ,Interim Dividend - Re 0.02 Per Share,dividend,0.02,,,,1.0
+2026-11-25,2026-11-25,BONLON,Bonlon Industries Limited,INE0B9A01018,EQ,Rights 1:1 @ Premium Rs 20/-,rights,,1:1,,,10.0
+2026-11-25,2026-11-25,VRAJ,Vraj Iron and Steel Limited,INE0S2V01010,EQ,Interim Dividend - Re 0.60 Per Share,dividend,0.6,,,,10.0
+2026-11-25,2026-11-25,ZEEL,Zee Entertainment Enterprises Limited,INE256A01028,EQ,Buy Back,buyback,,,,,1.0
+2026-11-27,2026-11-27,662GS2051,GOVERNMENT OF INDIA,IN0020160092,GS,Interest Payment,interestPayment,,,,,100.0
+2026-11-27,2026-11-27,FUSIONCX,Fusion CX Limited,INE0N2201019,EQ,Dividend - Re 0.75 Per Share,dividend,0.75,,,,1.0
+2026-11-27,2026-11-27,VGL,VARVEE GLOBAL LIMITED,INE273D01019,EQ,Face Value Split (Sub-Division) - From Rs 5/- Per Share To Rs 2/- Per Share,split,,,5.0,2.0,2.0
+2026-11-30,2026-11-30,INTERARCH,Interarch Building Solutions Limited,INE00M901018,EQ,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share,split,,,10.0,2.0,2.0
+2026-11-30,2026-11-30,TECHM,Tech Mahindra Limited,INE669C01028,EQ,Bonus 1:1,bonus,,1:1,,,5.0
+2026-12-08,2026-12-08,SUKHJITS,Sukhjit Starch & Chemicals Limited,INE450E01011,EQ,Buy Back,buyback,,,,,5.0
+2026-12-09,2026-12-09,STEELCITY,Steel City Securities Limited,INE395H01011,EQ,Interim Dividend - Re 1 Per Share,dividend,1.0,,,,10.0
+2026-12-10,2026-12-10,ALLDIGI,Alldigi Tech Limited,INE835G01018,EQ,Buy Back,buyback,,,,,10.0
+2026-12-10,2026-12-10,KAPSTON,Kapston Services Limited,INE542Z01010,EQ,Face Value Split (Sub-Division) - From Rs 5 /- Per Share To Re 1/- Per Share,split,,,5.0,1.0,1.0
+2026-12-10,2026-12-10,SPAL,S. P. Apparels Limited,INE212I01016,EQ,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share,split,,,10.0,2.0,2.0
+2026-12-11,2026-12-11,883GS2041,GOVERNMENT OF INDIA,IN0020110063,GS,Interest Payment,interestPayment,,,,,100.0
+2026-12-11,2026-12-11,MLKFOOD,Milkfood Limited,INE588G01021,EQ,Interim Dividend - Rs 1.25 Per Share,dividend,1.25,,,,5.0
+2026-12-11,2026-12-11,PATANJALI,Patanjali Foods Limited,INE619A01035,EQ,Interim Dividend - Rs 1.25 Per Share,dividend,1.25,,,,2.0
+2026-12-18,2026-12-18,773GS2034,GOVERNMENT OF INDIA,IN0020150051,GS,Interest Payment,interestPayment,,,,,100.0
+2026-12-18,2026-12-19,CAMLINFINE,Camlin Fine Sciences Limited,INE052I01032,EQ,Rights 51:290 @ Premium Rs 73/-,rights,,51:290,,,1.0
+2026-12-18,2026-12-18,CHOICEIN,Choice International Limited,INE102B01014,EQ,Bonus 1:1,bonus,,1:1,,,10.0
+2026-12-21,2026-12-21,813GS2045,GOVERNMENT OF INDIA,IN0020150044,GS,Interest Payment,interestPayment,,,,,100.0
+2026-12-22,2026-12-22,923GS2043,GOVERNMENT OF INDIA,IN0020130079,GS,Interest Payment,interestPayment,,,,,100.0
+2026-12-22,2026-12-22,GAIL,GAIL (India) Limited,INE129A01019,EQ,Interim Dividend - Rs 5 Per Share,dividend,5.0,,,,10.0
+2026-12-23,2026-12-23,BOSCHLTD,Bosch Limited,INE323A01026,EQ,Bonus 3:1,bonus,,3:1,,,2.0
+2026-12-23,2026-12-23,BOSCHLTD,Bosch Limited,INE323A01026,EQ,Face Value Split (Sub-Division) - From Rs 10/- Per Share To Rs 2/- Per Share,split,,,10.0,2.0,2.0
+2026-12-24,2026-12-24,679GS2029,GOVERNMENT OF INDIA,IN0020160118,GS,Interest Payment,interestPayment,,,,,100.0
+2026-12-24,2026-12-24,SBCL,Shivalik Bimetal Controls Limited,INE386D01027,EQ,Bonus 2:1,bonus,,2:1,,,2.0
+2026-12-29,2026-12-29,CANFINHOME,Can Fin Homes Limited,INE477A01012,EQ,Interim Dividend - Rs 8.50 Per Share,dividend,8.5,,,,2.0
+2026-12-30,2026-12-30,83GS2042,GOVERNMENT OF INDIA,IN0020120062,GS,Interest Payment,interestPayment,,,,,100.0
+2026-12-30,2026-12-30,IOC,Indian Oil Corporation Limited,INE242A01010,EQ,Interim Dividend - Rs 3 Per Share,dividend,3.0,,,,10.0

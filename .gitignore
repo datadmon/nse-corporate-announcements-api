@@ -1,0 +1,7 @@
+__pycache__/
+.env
+nse_seen.json
+pdf/
+/*.csv
+/*.json
+!/repo.json
