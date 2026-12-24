@@ -61,7 +61,7 @@ Files in [`sample/`](sample), CSV and JSON each:
 
 ## Other lists on the same site
 
-`index=sme` gives NSE Emerge companies, `debt`, `mf` and `invitsreits` the other segments. Results as numbers, insider trades and named shareholders are not in a JSON list. They are in XBRL files that each filing links to. How to read them is written down in [quarterly results, revenue, profit and EPS](https://dev.to/datadaemon/is-there-an-nse-api-for-quarterly-results-revenue-profit-and-eps-of-indian-companies-as-json-from-3j2o) and [insider trading: promoter and director buys, sells and pledges](https://dev.to/datadaemon/is-there-an-nse-insider-trading-api-promoter-and-director-buys-sells-and-pledges-as-json-in-python-9en).
+`index=sme` gives NSE Emerge companies, `debt`, `mf` and `invitsreits` the other segments. Results as numbers, insider trades and named shareholders are not in a JSON list. They are in XBRL files that each filing links to. How to read them is written down in [quarterly results, revenue, profit and EPS](https://dev.to/daemondata/is-there-an-nse-api-for-quarterly-results-revenue-profit-and-eps-of-indian-companies-as-json-from-3j2o) and [insider trading: promoter and director buys, sells and pledges](https://dev.to/daemondata/is-there-an-nse-insider-trading-api-promoter-and-director-buys-sells-and-pledges-as-json-in-python-9en).
 
 ## Script or service
 
