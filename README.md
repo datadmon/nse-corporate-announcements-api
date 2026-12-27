@@ -69,6 +69,20 @@ For a personal alert, a notebook or a dividend calendar, `nse.py` is enough. Run
 
 If the job is a product, with somebody waiting for each filing, look at the hosted version I run: [NSE Corporate Announcements API](https://apify.com/data_daemon/nse-corporate-announcements). It opens the XBRL files (financial results, insider trades, shareholders), keeps the memory of the feed, and costs **$0.005 per row** on Apify's Free and Starter plans, 15% less on Scale and 30% less on Business (24 December 2026). No start fee, and a run without news costs nothing. As a measure: October 2026 had 14,045 main-board announcements, about $70. `hosted.py` calls it, with a free `quote` first.
 
+A `quote` prints the Actor’s `ESTIMATE` record, including any reports it could not count. Check the date range, row estimate and timeout before running a paid command. Set `--timeout` in seconds for longer runs.
+
+```bash
+python hosted.py quote --reports announcements --symbols TCS --from 2026-12-01 --to 2026-12-07
+```
+
+For a daily `feed`, keep the same `--name` and filters. Change `--out` for the next delivery. Keep any partial file because the feed may already remember those filings.
+
+Keep `apify_export.py` next to `hosted.py`. Set `APIFY_TOKEN` in the environment. Each paid order needs an explicit `--max-cost` in USD. Use a fresh `--out` file for **each new order**. Keep its `.receipt.json` private. It contains your inputs and the run and dataset IDs once confirmed.
+
+If the connection breaks, repeat the exact command from the same folder with its receipt intact. It can finish downloading the same run. If the start was unconfirmed, check Apify Console before ordering again. To recover a known dataset, use `python hosted.py reread DATASET_ID --out recovered.json`. This starts no Actor.
+
+Existing files are preserved. A failed run, a charge limit or an unverified count gives a nonzero exit. If rows were recovered, look for `.partial.json` and check the run message before using them.
+
 An MCP client can use it as a tool: `https://mcp.apify.com/?tools=data_daemon/nse-corporate-announcements`, with an Apify token as bearer token.
 
 ---
